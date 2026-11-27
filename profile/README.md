@@ -6,10 +6,10 @@
 
 | 서비스 | 하는 일 | 주소 |
 |---|---|---|
-| 디코가드 | 주소만 넣으면 인증서, https 연결, 보안 헤더, 쿠키 설정 같은 바깥에서 보이는 보안 상태를 점검합니다. 공격적인 점검은 하지 않습니다. | [guard.dicolab.co.kr](https://guard.dicolab.co.kr) |
-| Dico AIO | 블로그 글이 검색과 AI 답변에 잡히기 좋은지 점검하고 고치는 글쓰기 도구입니다. | [aio.dicolab.co.kr](https://aio.dicolab.co.kr) |
-| 디코싸인 | 계약서를 보내면 상대가 휴대폰에서 읽고 서명하는 전자계약 서비스입니다. | [sign.dicolab.co.kr](https://sign.dicolab.co.kr) |
-| 디코랩 | 홈페이지와 웹앱의 기획, 디자인, 개발, 유지보수를 합니다. | [dicolab.co.kr](https://dicolab.co.kr) |
+| 디코가드 | 주소만 넣어 웹사이트 보안 설정 점검 | [guard.dicolab.co.kr](https://guard.dicolab.co.kr) |
+| Dico&nbsp;AIO | 블로그 글의 검색·AI 노출 점검 글쓰기 도구 | [aio.dicolab.co.kr](https://aio.dicolab.co.kr) |
+| 디코싸인 | 휴대폰으로 서명하는 전자계약 | [sign.dicolab.co.kr](https://sign.dicolab.co.kr) |
+| 디코랩 | 홈페이지·웹앱 기획, 디자인, 개발, 유지보수 | [dicolab.co.kr](https://dicolab.co.kr) |
 
 ## 공개 문서
 
